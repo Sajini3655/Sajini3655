@@ -6,18 +6,9 @@
 
 ## About
 
-I’m an **Information Technology undergraduate at the University of Moratuwa** interested in **software engineering, DevOps, and AI/ML**. My projects span full-stack web applications, distributed backend systems, and AI integration.
+I’m an **Information Technology undergraduate at the University of Moratuwa** interested in **software engineering, DevOps, and AI/ML**. I’ve built full-stack web applications, worked on distributed backend systems, and integrated AI features into web apps.
 
-I enjoy building APIs, working with databases, and thinking through how applications handle failures. Through my projects, I’ve worked with Docker, Kubernetes, GitHub Actions, Prometheus, and Grafana. I’m currently deepening my skills in deployment automation, cloud infrastructure, and system observability.
-
-## Selected Projects
-
-| Project | What I worked on |
-| --- | --- |
-| [FlowForge](https://github.com/Sajini3655/Flowforge) | Independently built a distributed workflow platform using Spring Boot, RabbitMQ, Redis, and WSO2 API Manager. Implemented retries, dead-letter queues, and idempotency, and worked with container and monitoring tools. |
-| [Nexora](https://github.com/Sajini3655/Nexora) | Contributed to a team project management platform. Developed the admin dashboard, user registration and role assignment, manager workflows, and an AI chatbot that summarizes conversations and helps turn them into tickets. |
-| [PhysicsLab](https://github.com/vishiiboy/physicslab) | Contributed to a bilingual A/L Physics learning platform with interactive practicals and AI-assisted question interpretation. Worked with pull requests, merge conflict resolution, and release checks. |
-| [FabricLab](https://github.com/Sajini3655/fabriclab) | Built a browser-based cloth simulation lab using TypeScript and WebGPU. Worked with automated testing, GitHub Actions, and GitHub Pages. |
+I enjoy building APIs, working with databases, and figuring out how applications should handle failures. In my projects, I’ve used Docker to run services, GitHub Actions to automate builds and tests, and Prometheus and Grafana to monitor applications.
 
 ## Technical Skills
 
@@ -26,16 +17,17 @@ I enjoy building APIs, working with databases, and thinking through how applicat
 | **Languages** | Java · Python · JavaScript · TypeScript · C++ · SQL |
 | **Backend & APIs** | Spring Boot · Spring Security · Node.js · PHP · REST APIs · WebSockets · WSO2 API Manager |
 | **Frontend** | React · Next.js · HTML · CSS · Tailwind CSS |
-| **Databases** | PostgreSQL · MySQL · MongoDB · Redis · Prisma |
+| **Databases & ORM** | PostgreSQL · MySQL · MongoDB · Redis · Prisma |
 | **Distributed Systems** | RabbitMQ · Asynchronous workers · Retries · Dead-letter queues · Idempotency |
 | **DevOps & Observability** | Docker · Kubernetes · Git · GitHub Actions · CI/CD · Prometheus · Grafana |
+| **Testing** | JUnit 5 · Testcontainers · Vitest · Playwright |
 | **AI & Data** | AI API integration · Machine learning fundamentals · Pandas · NumPy · Scikit-learn |
 | **Graphics & Embedded** | WebGPU · WGSL · OpenGL · Arduino · ESP32 |
 
 ## Currently Exploring
 
 - Linux administration and cloud infrastructure on AWS and Google Cloud
-- CI/CD pipelines, deployment automation, and infrastructure monitoring
+- Deployment automation, CI/CD, and infrastructure monitoring
 - Distributed system design and practical AI/ML applications
 
 ## Connect
@@ -43,7 +35,7 @@ I enjoy building APIs, working with databases, and thinking through how applicat
 <p align="center">
   <a href="https://sajini3655.github.io/portfolio/">Portfolio</a>
   &nbsp;•&nbsp;
-  <a href="https://linkedin.com/in/sajini-tharushika-15990234">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/sajini-tharushika-15990234b/">LinkedIn</a>
   &nbsp;•&nbsp;
   <a href="mailto:sajinitharushika3655@gmail.com">Email</a>
 </p>
